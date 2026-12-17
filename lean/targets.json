@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011135-AAC9-Erdos319MinimalSignedReciprocalZeroSumsHaveDensityOne",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "ba64969c8c305e0fda4084dadead602ae8ad613cd1df273d3598e8b53ce18a5f",
+      "source": {
+        "revision": "28b21bb65c25d31cd3a33dd4fbf1d89bfe3b80ea",
+        "path": "README.md",
+        "sha256": "d9a1d56fc350bf5a343e8210c01618a800111417f9be0488f951e96bc0a0d42b",
+        "authors": [
+          "popular_12345"
+        ],
+        "locator": "July 16, 2026 circulation draft, Section 1, Candidate theorem, printed page 2. Sections 2–7 give the argument, with same-sign minimality in Section 6 and the limit in Section 7.",
+        "prior_credit": "Paul Erdős and Ronald L. Graham posed the underlying extremal problem. Sarosh Adenwalla drew a linear lower bound from Ernest S. Croot III’s unit-fraction theorem. The unrefereed density-one argument is attributed to the submitter popular_12345 and uses results of David Conlon and coauthors and of Croot."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $c(N)$ be the maximum cardinality of an admissible set of denominators for $N$. Then\n$$\n\\lim_{N\\to\\infty}\\frac{c(N)}{N}=1.\n$$",
+          "title": "The density-one limit for minimal signed reciprocal zero sums in Erdős Problem 319",
+          "value": "Formalizing the limit tests whether admissible signed reciprocal relations can use an arbitrarily large fraction of the available denominators for every sufficiently large bound. The target includes the inherited signs on each proper nonempty subset."
+        },
+        "zh": {
+          "statement": "设 $c(N)$ 为给定 $N$ 时合格分母集合的最大基数。则\n$$\n\\lim_{N\\to\\infty}\\frac{c(N)}{N}=1.\n$$",
+          "title": "埃尔德什第319题中极小带符号倒数零和集的极限密度为一",
+          "value": "该形式化检验，对每个充分大的分母上界，合格的带符号倒数关系能否覆盖任意接近全部分母的比例。每个非空真子集须沿用原有符号。"
+        }
+      }
+    }
+  }
 }
